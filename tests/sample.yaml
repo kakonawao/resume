@@ -1,0 +1,97 @@
+document:
+  class: fortysecondscv
+  options:
+    - a4paper
+    - 10pt
+    - topbottommargin=32pt
+    - leftrightmargin=24pt
+  skill_icons:
+    Python: python
+    JavaScript: js
+    Java: java
+    PostgreSQL: database
+    MongoDB: leaf
+    Neo4j: project-diagram
+    Django: guitar
+    Flask: flask
+    FastAPI: bolt
+    React: react
+    AWS: aws
+    Github Actions: github
+    Docker: docker
+    Kubernetes: dharmachakra
+    Terraform: cubes
+  my_day:
+    mentor: 2
+    design: 4
+    document: 3
+    plan: 2
+    code: 2
+    review: 2
+
+personal:
+  name: Jon Doe
+  title: Software Engineer
+  email: john.doe@email.com
+  phone: +353555123456
+  location: Dublin, IE
+  timezone: Europe/Dublin
+  links:
+    linkedin: https://linkedin.com/in/johndoe
+    github: https://github.com/johndoe
+
+summary: >
+  Experienced in doing work.
+
+languages:
+  - language: English
+    level: 5
+    flag: en
+  - language: French
+    level: 2
+    flag: fr
+
+skills:
+  languages:
+    - skill: C++
+      level: 4
+  data:
+    - skill: PostgreSQL
+      level: 5
+  frameworks:
+    - skill: Django
+      level: 5
+  platforms:
+    - skill: AWS
+      level: 4
+
+education:
+  - institution: University of Burgers
+    degree: BSc. Burger Flipping
+    start: 1995
+    end: 2000
+    description:
+      - Graduated with honours
+
+experience:
+  - employer: McDonald's
+    start: 2001-01
+    end: 2005-06
+    technologies:
+      - Grill
+      - Cash Register
+    projects:
+      - role: Burger Flipper
+        end: 2003-04
+        technologies:
+          - Spatula
+          - Griddle
+        description:
+          - Flipped burgers.
+          - Fried potatoes.
+      - role: Customer Service
+        technologies:
+          - POS System
+          - De-escalation
+        description:
+          - Dealt with angry customers.

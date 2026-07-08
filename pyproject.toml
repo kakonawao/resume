@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "resume"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+resume = "resume.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
